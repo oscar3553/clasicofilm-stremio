@@ -12,7 +12,7 @@ OUTPUT_DIR = "addon"
 def fetch_json(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.1)"}
+        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.2)"}
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -40,10 +40,19 @@ def get_all_posts():
     return posts
 
 
+def strip_styles_and_scripts(raw_html):
+    text = html.unescape(raw_html)
+    text = re.sub(r"<style\b[^>]*>.*?</style>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<script\b[^>]*>.*?</script>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    return text
+
+
 def extract_hf_mp4_urls(raw_html):
-    unescaped = html.unescape(raw_html)
-    pattern = r"https?://huggingface\.co/[^\s'\"<>]+\.mp4(?:\?[^\s'\"<>]*)?"
-    matches = re.findall(pattern, unescaped, flags=re.IGNORECASE)
+    text = strip_styles_and_scripts(raw_html)
+    text = urllib.parse.unquote(text)
+
+    pattern = r"https?://huggingface\.co/[^\s'\"<>\\]+\.mp4(?:\?[^\s'\"<>\\]*)?"
+    matches = re.findall(pattern, text, flags=re.IGNORECASE)
 
     cleaned = []
     for u in matches:
@@ -85,15 +94,14 @@ def clean_movie_title(title_text):
 
 
 def extract_poster(entry, raw_html):
-    # 1. Busca la primera imagen de la entrada (excluyendo iconos pequeños o gifs de blogger)
-    img_matches = re.findall(r"<img[^>]+src=['\"]([^'\"]+)['\"]", raw_html, flags=re.IGNORECASE)
+    clean_html = strip_styles_and_scripts(raw_html)
+    img_matches = re.findall(r"<img[^>]+src=['\"]([^'\"]+)['\"]", clean_html, flags=re.IGNORECASE)
     for src in img_matches:
         src_clean = html.unescape(src)
         if any(skip in src_clean.lower() for skip in ["resources.blogblog.com", "img1.blogblog.com", "spacer.gif", "icon"]):
             continue
         return src_clean
 
-    # 2. Respaldo: miniatura de Blogger
     thumb = entry.get("media$thumbnail", {})
     if isinstance(thumb, dict) and thumb.get("url"):
         return thumb["url"]
@@ -101,14 +109,14 @@ def extract_poster(entry, raw_html):
 
 
 def extract_synopsis(plain_body):
-    # Intenta capturar el texto justo después de la palabra "Sinopsis" hasta "Premios", "Críticas" o final
     match = re.search(
-        r"\bSinopsis\b\s*[:\-–—]?\s*(.+?)(?=\b(?:Premios|Cr[ií]ticas?|Reparto|Direcci[oó]n|Guion|M[uú]sica|Fotograf[ií]a|Productora|G[eé]nero)\b|$)",
+        r"\bSinopsis\b\s*[:\-–—]?\s*(.+?)(?=\b(?:Premios|Cr[ií]ticas?|Reparto|Direcci[oó]n|Guion|M[uú]sica|Fotograf[ií]a|Productora|G[eé]nero|Ficha\s+t[eé]cnica|Ver\s+online|Descargar)\b|$)",
         plain_body,
         flags=re.IGNORECASE
     )
     if match:
         synopsis = re.sub(r"\s+", " ", match.group(1)).strip()
+        synopsis = re.sub(r"\b(?:body|html)\s*,\s*(?:html|body)\s*\{.*$", "", synopsis, flags=re.IGNORECASE).strip()
         if len(synopsis) > 25:
             return synopsis[:600]
     return None
@@ -144,16 +152,18 @@ def main():
     os.makedirs(os.path.join(OUTPUT_DIR, "stream", "movie"), exist_ok=True)
 
     posts = get_all_posts()
+    print(f"Entradas obtenidas del feed: {len(posts)}")
+
     metas = []
     streams_by_imdb = {}
 
     for entry in posts:
         raw_title = html.unescape(entry.get("title", {}).get("$t", "")).strip()
         raw_content = entry.get("content", {}).get("$t", "")
-        plain_body = re.sub(r"<[^>]+>", " ", html.unescape(raw_content))
-        plain_body = re.sub(r"\s+", " ", plain_body)
+        clean_html = strip_styles_and_scripts(raw_content)
+        plain_body = re.sub(r"<[^>]+>", " ", clean_html)
+        plain_body = re.sub(r"\s+", " ", plain_body).strip()
 
-        # FILTRO PRINCIPAL: solo películas con .mp4 de Hugging Face
         hf_urls = extract_hf_mp4_urls(raw_content)
         if not hf_urls:
             continue
@@ -206,7 +216,6 @@ def main():
     with open(os.path.join(OUTPUT_DIR, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest_data, f, ensure_ascii=False, indent=2)
 
-    # Copia el logo dentro de addon/ si existe en la raíz
     for logo_name in ["logo.png", "logo.jpg", "logo.jpeg", "logo.webp"]:
         if os.path.exists(logo_name):
             with open(logo_name, "rb") as src_img, open(os.path.join(OUTPUT_DIR, logo_name), "wb") as dst_img:
