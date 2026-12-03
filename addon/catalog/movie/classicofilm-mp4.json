@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt0054127",
+      "type": "movie",
+      "name": "Alaska, tierra de oro",
+      "year": 1960,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFMk8VwvfZg8qn7n8OkAgw-ZDkVWsrNuJA8miMl-pIcEP8G08b50eT8QzGXQkPBUGweO2xKc1hdYPForqdtbV6H8JSAoaq2W3kaKVcrNtsgF9M7RVLHGHDZ24pZrTD5U9NS5L2d68vUI9FRSw2Brla8jjFm9xec0ySxu0Qdtyf16_2Kb2rIWB4F8aEf2Iq/s320/Captura%20de%20pantalla_2-12-2026_172826_dvdstorespain.es.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFMk8VwvfZg8qn7n8OkAgw-ZDkVWsrNuJA8miMl-pIcEP8G08b50eT8QzGXQkPBUGweO2xKc1hdYPForqdtbV6H8JSAoaq2W3kaKVcrNtsgF9M7RVLHGHDZ24pZrTD5U9NS5L2d68vUI9FRSw2Brla8jjFm9xec0ySxu0Qdtyf16_2Kb2rIWB4F8aEf2Iq/s320/Captura%20de%20pantalla_2-12-2026_172826_dvdstorespain.es.jpeg"
+    },
+    {
       "id": "tt0047264",
       "type": "movie",
       "name": "Cuando ruge la marabunta",
