@@ -2,7 +2,7 @@ name: Update ClasicoFilm Stremio Addon
 
 on:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
