@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt0055824",
+      "type": "movie",
+      "name": "El cabo del terror",
+      "year": 1962,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_eK5mlmrFzGBznyzPeg6FJKMh_FhBKw9hXYBW865d_PFo0XYB5EXW1ny_kt978dYMgy1YwA1ukQOF2WRtWE-22UZCexHz5Urn4XBrOYoUn8jED0BntqyYVQjnJqsPJpUxe0BKjeRrnHSv/s320/terror_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_eK5mlmrFzGBznyzPeg6FJKMh_FhBKw9hXYBW865d_PFo0XYB5EXW1ny_kt978dYMgy1YwA1ukQOF2WRtWE-22UZCexHz5Urn4XBrOYoUn8jED0BntqyYVQjnJqsPJpUxe0BKjeRrnHSv/s320/terror_.jpg",
+      "description": "Sam Bowden, un respetable abogado de una pequeña ciudad, ve cómo su tranquila vida se convierte en una pesadilla cuando Max Cady, un criminal que pasó ocho años en la cárcel por su culpa, no deja de acechar a su mujer y a su hija adolescente. La ayuda que le ofrece el jefe de la policía local resulta inútil, y él, legalmente, no puede hacer nada para alejar a Cady de su familia. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
       "id": "tt0054127",
       "type": "movie",
       "name": "Alaska, tierra de oro",
