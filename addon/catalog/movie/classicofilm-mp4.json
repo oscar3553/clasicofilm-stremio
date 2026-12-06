@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt0050212",
+      "type": "movie",
+      "name": "El puente sobre el río Kwai",
+      "year": 1957,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEDcu5j1_JHKqaWPTKbqWQuL2WOLxz7H8DI0W077sX_FlGLNkMIKJsib_Yk7oROQRFdCVMIOsdCXncO048JNI8lyfnLzlAoADqfN_i6EBQFBWWDAH9Z42BHHmVG6OI-Lo5A-U9lSDYUXt0eNar9C4qIC7pvUhKifiodrFPy2CdhotJV3LE6tQPhVLs9elp/s320/bridge%20on%20the%20river%20kwai%2001092015.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEDcu5j1_JHKqaWPTKbqWQuL2WOLxz7H8DI0W077sX_FlGLNkMIKJsib_Yk7oROQRFdCVMIOsdCXncO048JNI8lyfnLzlAoADqfN_i6EBQFBWWDAH9Z42BHHmVG6OI-Lo5A-U9lSDYUXt0eNar9C4qIC7pvUhKifiodrFPy2CdhotJV3LE6tQPhVLs9elp/s320/bridge%20on%20the%20river%20kwai%2001092015.jpg"
+    },
+    {
       "id": "tt0088286",
       "type": "movie",
       "name": "Top Secret",
@@ -21,8 +29,8 @@
       "type": "movie",
       "name": "Excalibur",
       "year": 1981,
-      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-QrvRS8SkHPLwu5UrJBfee91_nLGiYrzAqi6rbAQo0OPhWnMmQUzdhXSkJXiHIZdHNXn-MJ5ht_T_Shq0y2X-qu0jdzqDmrozYY2T_z8aFXLNLrGMjDWpI5jvOhRHlNfcq7OH_SJIh5P39wCT6fZ5df7i4OGdD979f2Q3R12LAQf2NT-A_WCT_OSAfj0E/s320/2b823a72-f357-40d3-88e2-c2c3c09cc6d0.png",
-      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-QrvRS8SkHPLwu5UrJBfee91_nLGiYrzAqi6rbAQo0OPhWnMmQUzdhXSkJXiHIZdHNXn-MJ5ht_T_Shq0y2X-qu0jdzqDmrozYY2T_z8aFXLNLrGMjDWpI5jvOhRHlNfcq7OH_SJIh5P39wCT6fZ5df7i4OGdD979f2Q3R12LAQf2NT-A_WCT_OSAfj0E/s320/2b823a72-f357-40d3-88e2-c2c3c09cc6d0.png"
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTYwhwuqPXrrvgGqXoF9seDWD0IUjdU89VElbACVJvi9YpgQxL4MvhyphenhyphenhjRiKeXqkZwinw1waH1LtssBWkf5adMBeLzylTVsDGTeecki8tHrlRffPnB8kjuc9lOK5MVqVz5VlXiKivIbtgiNaoq2GWdQ3eTpvpl59d7-COhHD2uNHidjZ3FYzLzWxCb3H9D/s320/a9be8db9-390a-4cae-b02b-ee5bd35a9601.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTYwhwuqPXrrvgGqXoF9seDWD0IUjdU89VElbACVJvi9YpgQxL4MvhyphenhyphenhjRiKeXqkZwinw1waH1LtssBWkf5adMBeLzylTVsDGTeecki8tHrlRffPnB8kjuc9lOK5MVqVz5VlXiKivIbtgiNaoq2GWdQ3eTpvpl59d7-COhHD2uNHidjZ3FYzLzWxCb3H9D/s320/a9be8db9-390a-4cae-b02b-ee5bd35a9601.png"
     },
     {
       "id": "tt0055824",
@@ -434,6 +442,39 @@
       "year": 1948,
       "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT_16m0-jvYFPsiRuf0uVcVfedCBRwv9kxW-9hTS5GbhUdIkSsuxhrSzf7kx0hwEYvwVf80gD5pB9EjFqMz7mO_978KV-QvoUCKzsLwjMRAh0XsNIqJsE2nXkA3wIaX1sWVToz-ej_0lvt3LszNnJKmBnoQH51sb0Jz9Y_wYo610b7Jwg6lekiSHOi-DHU/s320/Captura%20de%20pantalla%202026-10-26%20171519.png",
       "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT_16m0-jvYFPsiRuf0uVcVfedCBRwv9kxW-9hTS5GbhUdIkSsuxhrSzf7kx0hwEYvwVf80gD5pB9EjFqMz7mO_978KV-QvoUCKzsLwjMRAh0XsNIqJsE2nXkA3wIaX1sWVToz-ej_0lvt3LszNnJKmBnoQH51sb0Jz9Y_wYo610b7Jwg6lekiSHOi-DHU/s320/Captura%20de%20pantalla%202026-10-26%20171519.png"
+    },
+    {
+      "id": "tt0083944",
+      "type": "movie",
+      "name": "Acorralado",
+      "year": 1982,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHEt_o9If-GQOdu4EpnA9pm9Nyx4T873q3F49FI6978Cmngc6GpsHfGikmZDhQn4OmdNRxE6xwwGI2Ftpj0-j-vUjPV4oaFEMKbsKetHhvnWqVMU6zDx2ADTmW7fbWWhhFm-AMehrn-hIAZvcSmAmIS8WFVzoAuXMTmLcd5VdUXd-_wsmdR4hK9dGV4yCx/s320/Captura%20de%20pantalla%202026-10-18%20084110.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHEt_o9If-GQOdu4EpnA9pm9Nyx4T873q3F49FI6978Cmngc6GpsHfGikmZDhQn4OmdNRxE6xwwGI2Ftpj0-j-vUjPV4oaFEMKbsKetHhvnWqVMU6zDx2ADTmW7fbWWhhFm-AMehrn-hIAZvcSmAmIS8WFVzoAuXMTmLcd5VdUXd-_wsmdR4hK9dGV4yCx/s320/Captura%20de%20pantalla%202026-10-18%20084110.png"
+    },
+    {
+      "id": "tt7405458",
+      "type": "movie",
+      "name": "El amo del mundo UHD",
+      "year": 1961,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu-Z0UDOAIvor7c1FrIvvbBhhrgh5ruKNowr9pIy_OxUQbP_q6jQf8y5oAIp2zKWfx0nttd-WszHMPhe4vdmhk1APQlmhK-EGP6R9ytZoIPvWsEGPGlOLNkmZphCstbpI7-ubUpuCZm4dUhN2EYghCdvm7htrfOjzGno1-p0TARBeVcfUt7By5rhLQzw/s320/7195h89iemL._SL1091_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu-Z0UDOAIvor7c1FrIvvbBhhrgh5ruKNowr9pIy_OxUQbP_q6jQf8y5oAIp2zKWfx0nttd-WszHMPhe4vdmhk1APQlmhK-EGP6R9ytZoIPvWsEGPGlOLNkmZphCstbpI7-ubUpuCZm4dUhN2EYghCdvm7htrfOjzGno1-p0TARBeVcfUt7By5rhLQzw/s320/7195h89iemL._SL1091_.jpg",
+      "description": "Morgantown es una pequeña ciudad situada cerca de un volcán de cuyo cráter sale constantemente fuego y ruidos extraños. Los habitantes de la localidad denominan a este misterio como \"La Gran Curiosidad\". Un científico, su hija y su futuro yerno, junto a un agente del gobierno, preparan una expedición al interior del cráter. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt2802154",
+      "type": "movie",
+      "name": "Leviathan",
+      "year": 1989,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5oE881ybLcHBKkRB5Cq2caqmcJmrGtbM4vy7nQK3gk0gaLovqEhyM94syWE1C8IP3Uyu-lofsIdhoLFocuJ3hHjJul55eeWETsYtAgXmQSjo3cv0Rjy1l4Gqw-yci8RHMctKyWWvGeVEVIYzOG4bmIYBWb1PxXNxqC6EolgwgHW5oDUYt0HL3v2eN9jz3/s320/Captura%20de%20pantalla_16-10-2026_17265_www.jpc.de.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5oE881ybLcHBKkRB5Cq2caqmcJmrGtbM4vy7nQK3gk0gaLovqEhyM94syWE1C8IP3Uyu-lofsIdhoLFocuJ3hHjJul55eeWETsYtAgXmQSjo3cv0Rjy1l4Gqw-yci8RHMctKyWWvGeVEVIYzOG4bmIYBWb1PxXNxqC6EolgwgHW5oDUYt0HL3v2eN9jz3/s320/Captura%20de%20pantalla_16-10-2026_17265_www.jpc.de.jpeg"
+    },
+    {
+      "id": "tt0074452",
+      "type": "movie",
+      "name": "Ha llegado el águila",
+      "year": 1976,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNr8qfiOmLSgZKiEstLlGBal1ZIH8uBrfmOgu395TFmx1gJO8KgFT9TRguFMr8OmVCHkeEWY89S4vkwCAK8kGdA6Z3W0lNXa4VVtU0tBkbs50o3YjePByBpleeZKVkPKwXHGoPKLkVNkyF5JCcwWoEdNPWYe1tT9iIGDY5HysYPSEdzwfpjzYY4lM1udai/s320/10323397_1_92.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNr8qfiOmLSgZKiEstLlGBal1ZIH8uBrfmOgu395TFmx1gJO8KgFT9TRguFMr8OmVCHkeEWY89S4vkwCAK8kGdA6Z3W0lNXa4VVtU0tBkbs50o3YjePByBpleeZKVkPKwXHGoPKLkVNkyF5JCcwWoEdNPWYe1tT9iIGDY5HysYPSEdzwfpjzYY4lM1udai/s320/10323397_1_92.jpg"
     },
     {
       "id": "tt0045061",
