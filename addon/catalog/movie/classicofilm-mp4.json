@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt0072308",
+      "type": "movie",
+      "name": "El coloso en llamas",
+      "year": 1974,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBvZXKmnp0dDNYB4qBiKZUR_tfzSeqmTyrvbh904oV8J6rqFEzaRPEjJlZyBOFrgoTCJ4-yjzyUFNrIT7yBUi-oBOwnK6qG7VTaqfR9qchAeXzcXh3TWrhXwyHAcn_qHBDNUOv_1ajm1nEDVuqoXhKE0z3hEm4dVkirsFE66wAc4-D5SAIY-zsWhjoLaQv/s320/f8f0e567-c12d-4dde-b460-b3e7cf7b2f82.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBvZXKmnp0dDNYB4qBiKZUR_tfzSeqmTyrvbh904oV8J6rqFEzaRPEjJlZyBOFrgoTCJ4-yjzyUFNrIT7yBUi-oBOwnK6qG7VTaqfR9qchAeXzcXh3TWrhXwyHAcn_qHBDNUOv_1ajm1nEDVuqoXhKE0z3hEm4dVkirsFE66wAc4-D5SAIY-zsWhjoLaQv/s320/f8f0e567-c12d-4dde-b460-b3e7cf7b2f82.png"
+    },
+    {
       "id": "tt0053172",
       "type": "movie",
       "name": "Confidencias de medianoche",
@@ -451,6 +459,49 @@
       "year": 1948,
       "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT_16m0-jvYFPsiRuf0uVcVfedCBRwv9kxW-9hTS5GbhUdIkSsuxhrSzf7kx0hwEYvwVf80gD5pB9EjFqMz7mO_978KV-QvoUCKzsLwjMRAh0XsNIqJsE2nXkA3wIaX1sWVToz-ej_0lvt3LszNnJKmBnoQH51sb0Jz9Y_wYo610b7Jwg6lekiSHOi-DHU/s320/Captura%20de%20pantalla%202026-10-26%20171519.png",
       "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT_16m0-jvYFPsiRuf0uVcVfedCBRwv9kxW-9hTS5GbhUdIkSsuxhrSzf7kx0hwEYvwVf80gD5pB9EjFqMz7mO_978KV-QvoUCKzsLwjMRAh0XsNIqJsE2nXkA3wIaX1sWVToz-ej_0lvt3LszNnJKmBnoQH51sb0Jz9Y_wYo610b7Jwg6lekiSHOi-DHU/s320/Captura%20de%20pantalla%202026-10-26%20171519.png"
+    },
+    {
+      "id": "tt0048028",
+      "type": "movie",
+      "name": "Al Este del Edén",
+      "year": 1955,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzoQjvIOdoZQBx3Ltfpr35ptt-dw6NDrbpiLB2pGWxlzfMG9w4OBLJorcorAQ73HpqZ9q3a2mpQ6Gk8tBY8xjh3tLSe9CzvXPtboZxukmh05nj3DUVCi17elcAnXQ0t3PGW8Q_YOeeoQDOsYEoZeJqD--zv-ChEVzh0_kgJ2KzlJO6OTBtvgh8MAW8bA/s320/eden.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzoQjvIOdoZQBx3Ltfpr35ptt-dw6NDrbpiLB2pGWxlzfMG9w4OBLJorcorAQ73HpqZ9q3a2mpQ6Gk8tBY8xjh3tLSe9CzvXPtboZxukmh05nj3DUVCi17elcAnXQ0t3PGW8Q_YOeeoQDOsYEoZeJqD--zv-ChEVzh0_kgJ2KzlJO6OTBtvgh8MAW8bA/s320/eden.jpg",
+      "description": "Un granjero californiano tiene dos hijos, Cal y Aron, de caracteres muy diferentes, pero ambos compiten por el cariño de su padre. La situación de Cal se complica cuando averigua que, en realidad, su madre no sólo no está muerta, sino que además regenta un local de alterne. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0031252",
+      "type": "movie",
+      "name": "Corazones indomables",
+      "year": 1939,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjLRQhYWyc8URZTlteW30idPp0YRRaz4JL1fkcuK9ghUv3gg_8tDHEQaqWDbMmiIiE8m_u8QOph6FuZW6ePQ38ZjvIqiGcx7Q7AdiiC804XMiVsXA9-7TNXorRJ4gQhtIVioZjE5YEaGDsNclepdDXCdPNRMafuyypT8qdOeQ17fs_QzfoPQKn4S9mcg/s320/71WNLTUdKML._SL1100_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjLRQhYWyc8URZTlteW30idPp0YRRaz4JL1fkcuK9ghUv3gg_8tDHEQaqWDbMmiIiE8m_u8QOph6FuZW6ePQ38ZjvIqiGcx7Q7AdiiC804XMiVsXA9-7TNXorRJ4gQhtIVioZjE5YEaGDsNclepdDXCdPNRMafuyypT8qdOeQ17fs_QzfoPQKn4S9mcg/s320/71WNLTUdKML._SL1100_.jpg",
+      "description": "A principios de la Guerra de la Independencia Norteamericana (1775-1783) Colbert y Fonda forman parte de un grupo de campesinos rebeldes establecidos en una zona fronteriza del norte del estado de Nueva York, en la que luchan contra las tropas británicas y contra los indios. El maestro Ford exalta el espíritu patriota y los valores pioneros de los colonos al tiempo que retrata otro capítulo de la historia americana. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0053917",
+      "type": "movie",
+      "name": "Con él llegó el escándalo",
+      "year": 1960,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5WTT-9ixQE4fOoPw3SF-flXNyFMu2MdO4H5X5yt1hldq_tm9cQl-uojvir0Gn_bQbKfxi7w7-5gupzz3ANXNVUjZa-YuMR_Xqnl2UiFzpZIBPOff8L7wvZ2Uk0nGqVclV9Z-V9OOPVfBQNHXvBgpQlazv4WKAbHw-jTa6da1wIObSClmOrAj4Ek_b1xpZ/s320/Captura%20de%20pantalla%202026-10-19%20182141.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5WTT-9ixQE4fOoPw3SF-flXNyFMu2MdO4H5X5yt1hldq_tm9cQl-uojvir0Gn_bQbKfxi7w7-5gupzz3ANXNVUjZa-YuMR_Xqnl2UiFzpZIBPOff8L7wvZ2Uk0nGqVclV9Z-V9OOPVfBQNHXvBgpQlazv4WKAbHw-jTa6da1wIObSClmOrAj4Ek_b1xpZ/s320/Captura%20de%20pantalla%202026-10-19%20182141.png"
+    },
+    {
+      "id": "tt0120877",
+      "type": "movie",
+      "name": "Vampiro",
+      "year": 1958,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQZhItrvp1erRzwkCgdiXb3gvWCvgLHAFNXBUSnZtaE1DjQZ_DQYAvFpGhpc68g4Qmjhg5QQurFiQzXKgOjM7CBfVhxOAfaeIcf3lvxx95yKqURuDmuX4en8IfEfwSdgu_nyemoYiHG_2jUVOOmGWigOO5M2RNXz0FmvMzzJg-XaxQI7fMbB56m6nF-M3R/s320/Captura%20de%20pantalla%202026-10-19%20170116.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQZhItrvp1erRzwkCgdiXb3gvWCvgLHAFNXBUSnZtaE1DjQZ_DQYAvFpGhpc68g4Qmjhg5QQurFiQzXKgOjM7CBfVhxOAfaeIcf3lvxx95yKqURuDmuX4en8IfEfwSdgu_nyemoYiHG_2jUVOOmGWigOO5M2RNXz0FmvMzzJg-XaxQI7fMbB56m6nF-M3R/s320/Captura%20de%20pantalla%202026-10-19%20170116.png"
+    },
+    {
+      "id": "tt0058212",
+      "type": "movie",
+      "name": "Como matar a la propia esposa",
+      "year": 1965,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSAY98x6kVo-eZi-iggNEq34MUIhwbnmvhmxoWeGSgPLhS-kV6uQa45bgfedtTRtO7flDZa_DFwCXhFBgLPk-MK2MYEsf124Si679vzUgyqFxrBadwW3gtK6Cm8ACT19eQ-s-flcbhZJPcgXyXUSNGERnmZpj1BI_p0IvMyYyWYIZIzXNjM9Pjtm5E4A/s320/esposa.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSAY98x6kVo-eZi-iggNEq34MUIhwbnmvhmxoWeGSgPLhS-kV6uQa45bgfedtTRtO7flDZa_DFwCXhFBgLPk-MK2MYEsf124Si679vzUgyqFxrBadwW3gtK6Cm8ACT19eQ-s-flcbhZJPcgXyXUSNGERnmZpj1BI_p0IvMyYyWYIZIzXNjM9Pjtm5E4A/s320/esposa.jpg",
+      "description": "Un famoso dibujante de cómics (Lemmon) que adora su independencia y es enemigo acérrimo del matrimonio, se casa accidentalmente con una bella italiana (Lisi) en una despedida de soltero; pero muy pronto la convivencia de la pareja se volverá muy conflictiva. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
     },
     {
       "id": "tt0083944",
