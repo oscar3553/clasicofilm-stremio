@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt0051436",
+      "type": "movie",
+      "name": "Los bucaneros",
+      "year": 1958,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ5WIAly0E6m_o260kBJNnPCw7oRCZiIKJfx89-yBxhFtFepXHogpMG3JFNfOArvbdDw4GivHFh-xm-VrL27Aj4wumWcqhnWlOKvoSZGkpjeFymHGu27EyAQS3nJdDy1tgXNJjEhypdIY4Sp2rpgWnBzn5R6fmpNlJKYQFETbKaQwlQSkUCNVMN9QAIjek/s320/62328d47-ae1b-48b6-a8e1-6d16b8804712.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ5WIAly0E6m_o260kBJNnPCw7oRCZiIKJfx89-yBxhFtFepXHogpMG3JFNfOArvbdDw4GivHFh-xm-VrL27Aj4wumWcqhnWlOKvoSZGkpjeFymHGu27EyAQS3nJdDy1tgXNJjEhypdIY4Sp2rpgWnBzn5R6fmpNlJKYQFETbKaQwlQSkUCNVMN9QAIjek/s320/62328d47-ae1b-48b6-a8e1-6d16b8804712.png"
+    },
+    {
+      "id": "tt0083284",
+      "type": "movie",
+      "name": "Evasión o victoria",
+      "year": 1981,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTMsiJ9r2FZn11ibPXRBTTv4FsH9DwKiL0j_MmrEIrlveQCgTigsza66ZxXSjkB6aMAJgKoAEALHt5NvHmTP8WpR3vzhO1uFoaUa0pKPhPbW7fvk4Vcyg4wRsYEgrmOzTXQ1o2y0QPf-zX9laedAa81NrQkp7itursS2VjuOd8slk8VDBMr7qIT-s-P4a8/s320/24af054b390f40e53093067226cc6087.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTMsiJ9r2FZn11ibPXRBTTv4FsH9DwKiL0j_MmrEIrlveQCgTigsza66ZxXSjkB6aMAJgKoAEALHt5NvHmTP8WpR3vzhO1uFoaUa0pKPhPbW7fvk4Vcyg4wRsYEgrmOzTXQ1o2y0QPf-zX9laedAa81NrQkp7itursS2VjuOd8slk8VDBMr7qIT-s-P4a8/s320/24af054b390f40e53093067226cc6087.jpg"
+    },
+    {
       "id": "tt0073341",
       "type": "movie",
       "name": "El hombre que pudo reinar",
