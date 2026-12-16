@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt0047673",
+      "type": "movie",
+      "name": "Navidades blancas",
+      "year": 1954,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhy1vnQcs-2zcVFVgaoiYGctE-IGgkkKvTAMXeNLnsmblWoGtZ35_c6BTObh_Njx6Bt8jE2w-bxlRDDX1zgj5wY94tGGuaX0mat1BrrflwYhQFSfoTODCzxDIjsyqLtutULZcXfpSjBi7zBET0STWu7j0V7v3gGKvPPFlNtq6HlTWs0aEJ3lllBKgJPHXHo/s320/Captura%20de%20pantalla_15-12-2026_17931_www.platekompaniet.no.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhy1vnQcs-2zcVFVgaoiYGctE-IGgkkKvTAMXeNLnsmblWoGtZ35_c6BTObh_Njx6Bt8jE2w-bxlRDDX1zgj5wY94tGGuaX0mat1BrrflwYhQFSfoTODCzxDIjsyqLtutULZcXfpSjBi7zBET0STWu7j0V7v3gGKvPPFlNtq6HlTWs0aEJ3lllBKgJPHXHo/s320/Captura%20de%20pantalla_15-12-2026_17931_www.platekompaniet.no.jpeg"
+    },
+    {
       "id": "tt0066344",
       "type": "movie",
       "name": "Muchas gracias, Mr. Scrooge",
