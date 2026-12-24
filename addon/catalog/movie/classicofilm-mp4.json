@@ -1,9 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt0056085",
+      "type": "movie",
+      "name": "La conquista del Oeste",
+      "year": 1962,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvb1yxSX_o-eKutdW6VD2Tpjao8jvsDPHTzghYGp_5zPPjJzw2jipj3CST-nT0k1tlc7xroIZpgjzTzPYO3VoN-0SeaM4B-hMKsHYqplcun-eXdCuUp9FaSnBnSo4spV18v9F2V1uAx6zG/s320/91Z-WA3zSjL._AC_SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvb1yxSX_o-eKutdW6VD2Tpjao8jvsDPHTzghYGp_5zPPjJzw2jipj3CST-nT0k1tlc7xroIZpgjzTzPYO3VoN-0SeaM4B-hMKsHYqplcun-eXdCuUp9FaSnBnSo4spV18v9F2V1uAx6zG/s320/91Z-WA3zSjL._AC_SL1500_.jpg",
+      "description": "La expansión hacia el Oeste protagonizada por los colonos, la anexión de Texas (1845) y la incorporación de Arizona, Nuevo México y California, tras una guerra con México que se salda con la victoria de los Estados Unidos (Tratado De Guadalupe-Hidalgo:1848) suponen un avance espectacular de la frontera norteamericana hacia el Pacífico. La película consta de cuatro episodios sobre la colonización del Oeste que tienen lugar entre 1830 y 1890. Los dos primeros y el último, fueron dirigidos por Hathaway, y el tercero, por Marshall, pero incluye también un interludio, dirigido por John Ford, ambien"
+    },
+    {
       "id": "tt0082085",
       "type": "movie",
-      "name": "Impacto (19781)",
+      "name": "Impacto",
+      "year": 1978,
       "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8oHFS8yoy_kZymmV30pL50EFGfdooGDY39Y3mGQsUdreMEtzFpk8IwrxGZ8rBa-DqpS1_Y8TKXf9pOeTBIYpPwBo8RgfMwEKRqihlZGds1_y7qjjv-SKd3QXXwBHrpVDBIK4nXaq-nqaBJ6Xr9CJmyTwiQvGKmDmfex3GIPZ6DJRdAAHBPW4I4IBkseh7/s320/948x1200.jpg",
       "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8oHFS8yoy_kZymmV30pL50EFGfdooGDY39Y3mGQsUdreMEtzFpk8IwrxGZ8rBa-DqpS1_Y8TKXf9pOeTBIYpPwBo8RgfMwEKRqihlZGds1_y7qjjv-SKd3QXXwBHrpVDBIK4nXaq-nqaBJ6Xr9CJmyTwiQvGKmDmfex3GIPZ6DJRdAAHBPW4I4IBkseh7/s320/948x1200.jpg"
     },
@@ -622,7 +632,7 @@
       "description": "En 1945, un hombre con un solo brazo llega al desolado pueblo de Black Rock. Es John MacReedy (Spencer Tracy) y busca a Joe Komaco, un granjero japonés cuyo hijo le salvó la vida durante la guerra. El comportamiento de los vecinos es extrañamente hostil y grosero, y las preguntas de MacReedy sobre Komaco no reciben respuesta. Es evidente que ocultan algo, lo que despierta la curiosidad del forastero, que no está dispuesto a irse antes de averiguar el terrible secreto que esconde Black Rock. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
     },
     {
-      "id": "tt0162020",
+      "id": "tt1509767",
       "type": "movie",
       "name": "Los tres mosqueteros",
       "year": 1948,
