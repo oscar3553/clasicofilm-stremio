@@ -254,6 +254,10 @@ def main():
 
         print(f"[OK] Añadida: {clean_title} ({year}) [{resolution}] -> {imdb_id} ({len(hf_urls)} MP4)")
 
+    if not metas:
+        print("[AVISO] 0 películas detectadas. Se conserva el catálogo anterior para no vaciarlo.")
+        return
+
     with open("manifest.json", "r", encoding="utf-8") as f:
         manifest_data = json.load(f)
     manifest_data = sanitize_manifest(manifest_data)
