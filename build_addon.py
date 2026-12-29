@@ -13,7 +13,7 @@ PAGE_SIZE = 50  # Cambia a 100 si prefieres lotes de 100 películas
 def fetch_json(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.3)"}
+        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.4)"}
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -63,14 +63,16 @@ def clean_synopsis_text(synopsis):
 
 
 def extract_hf_mp4_urls(raw_html):
-    text = strip_styles_and_scripts(raw_html)
+    text = raw_html.replace("\\/", "/")
+    text = strip_styles_and_scripts(text)
     text = urllib.parse.unquote(text)
 
-    pattern = r"https?://huggingface\.co/[^\s'\"<>\\]+\.mp4(?:\?[^\s'\"<>\\]*)?"
+    pattern = r"https?://(?:www\.)?(?:huggingface\.co|hf\.co)/[^\s'\"<>\\]+\.mp4(?:\?[^\s'\"<>\\]*)?"
     matches = re.findall(pattern, text, flags=re.IGNORECASE)
 
     cleaned = []
     for u in matches:
+        u = re.sub(r"^https?://(?:www\.)?hf\.co/", "https://huggingface.co/", u, flags=re.IGNORECASE)
         u = u.replace("/blob/", "/resolve/")
         if u not in cleaned:
             cleaned.append(u)
@@ -206,16 +208,24 @@ def main():
 
     metas = []
     streams_by_imdb = {}
+    sample_logged = 0
 
     for entry in posts:
         raw_title = html.unescape(entry.get("title", {}).get("$t", "")).strip()
         raw_content = entry.get("content", {}).get("$t", "")
+        if not raw_content:
+            raw_content = entry.get("summary", {}).get("$t", "")
         clean_html = strip_styles_and_scripts(raw_content)
         plain_body = re.sub(r"<[^>]+>", " ", clean_html)
         plain_body = re.sub(r"\s+", " ", plain_body).strip()
 
         hf_urls = extract_hf_mp4_urls(raw_content)
         if not hf_urls:
+            if sample_logged < 3 and (".mp4" in raw_content.lower() or "huggingface" in raw_content.lower()):
+                found = re.findall(r".{0,40}(?:huggingface|hf\.co|\.mp4).{0,60}", raw_content, flags=re.IGNORECASE)
+                if found:
+                    print(f"[MUESTRA] '{raw_title}' -> {found[0]}")
+                    sample_logged += 1
             continue
 
         resolution = extract_resolution(raw_title)
