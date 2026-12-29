@@ -1,6 +1,6 @@
 {
-  "id": "org.classicofilm.mp4.addon",
-  "version": "1.0.0",
+  "id": "org.clasicofilm.mp4.addon",
+  "version": "1.0.1",
   "name": "ClasicoFilm MP4",
   "logo": "logo.png",
   "description": "Cine clásico de ClasicoFilm.com — Enlaces directos MP4 en Hugging Face",
@@ -17,8 +17,14 @@
   "catalogs": [
     {
       "type": "movie",
-      "id": "classicofilm-mp4",
-      "name": "ClasicoFilm MP4"
+      "id": "clasicofilm-mp4",
+      "name": "ClasicoFilm MP4",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     }
   ]
 }
