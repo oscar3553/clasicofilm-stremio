@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt0043379",
+      "type": "movie",
+      "name": "El hidalgo de los mares",
+      "year": 1951,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqe0I-4MmvAzUOJ0A2b1e9p2unn73kTu_pgu555qBqPL-bXoxJr1YZ3owofmMRpvKjjbOZvLNa-TNN41gkZeXgDaigIc9dN3uTYYpKmuw7TMzf3qWKb9JrVJTry3B9LT2rpCwoQf7c6qz-k68gc9RNpFL4-6Mfz_trSToWkq6-4dx3lHEhjD30QSghh4Ic/s320/capitan.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqe0I-4MmvAzUOJ0A2b1e9p2unn73kTu_pgu555qBqPL-bXoxJr1YZ3owofmMRpvKjjbOZvLNa-TNN41gkZeXgDaigIc9dN3uTYYpKmuw7TMzf3qWKb9JrVJTry3B9LT2rpCwoQf7c6qz-k68gc9RNpFL4-6Mfz_trSToWkq6-4dx3lHEhjD30QSghh4Ic/s320/capitan.jpg"
+    },
+    {
       "id": "tt0046951",
       "type": "movie",
       "name": "La senda de los elefantes",
