@@ -7,12 +7,13 @@ import urllib.request
 
 BLOG_FEED_URL = "https://www.classicofilm.com/feeds/posts/default"
 OUTPUT_DIR = "addon"
+PAGE_SIZE = 50  # Cambia a 100 si prefieres lotes de 100 películas
 
 
 def fetch_json(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.2)"}
+        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.3)"}
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -44,7 +45,21 @@ def strip_styles_and_scripts(raw_html):
     text = html.unescape(raw_html)
     text = re.sub(r"<style\b[^>]*>.*?</style>", " ", text, flags=re.IGNORECASE | re.DOTALL)
     text = re.sub(r"<script\b[^>]*>.*?</script>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<iframe\b[^>]*>.*?</iframe>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<iframe\b[^>]*>", " ", text, flags=re.IGNORECASE)
     return text
+
+
+def clean_synopsis_text(synopsis):
+    synopsis = re.sub(
+        r"""["']?\s*(?:width|height|frameborder|allow|allowfullscreen|scrolling|loading)\s*=\s*["']?[^"'>]+["']?""",
+        " ",
+        synopsis,
+        flags=re.IGNORECASE,
+    )
+    synopsis = re.sub(r"\b(?:body|html)\s*,\s*(?:html|body)\s*\{.*$", "", synopsis, flags=re.IGNORECASE)
+    synopsis = re.sub(r"\s+", " ", synopsis).strip(" \t\r\n\"'<>")
+    return synopsis
 
 
 def extract_hf_mp4_urls(raw_html):
@@ -115,8 +130,7 @@ def extract_synopsis(plain_body):
         flags=re.IGNORECASE
     )
     if match:
-        synopsis = re.sub(r"\s+", " ", match.group(1)).strip()
-        synopsis = re.sub(r"\b(?:body|html)\s*,\s*(?:html|body)\s*\{.*$", "", synopsis, flags=re.IGNORECASE).strip()
+        synopsis = clean_synopsis_text(match.group(1))
         if len(synopsis) > 25:
             return synopsis[:600]
     return None
@@ -147,9 +161,38 @@ def find_imdb_id(clean_title, year):
         return None
 
 
+def sanitize_manifest(manifest_data):
+    resources = manifest_data.get("resources", [])
+    cleaned_resources = []
+    has_catalog = False
+
+    for r in resources:
+        if r == "catalog":
+            has_catalog = True
+            cleaned_resources.append(r)
+        elif isinstance(r, dict):
+            if r.get("name") == "catalog":
+                has_catalog = True
+            cleaned_resources.append(r)
+
+    if not has_catalog:
+        cleaned_resources.insert(0, "catalog")
+    manifest_data["resources"] = cleaned_resources
+
+    for cat in manifest_data.get("catalogs", []):
+        if cat.get("id") == "clasicofilm-mp4":
+            extras = cat.setdefault("extra", [])
+            if not any(isinstance(e, dict) and e.get("name") == "skip" for e in extras):
+                extras.append({"name": "skip", "isRequired": False})
+
+    return manifest_data
+
+
 def main():
-    os.makedirs(os.path.join(OUTPUT_DIR, "catalog", "movie"), exist_ok=True)
-    os.makedirs(os.path.join(OUTPUT_DIR, "stream", "movie"), exist_ok=True)
+    catalog_dir = os.path.join(OUTPUT_DIR, "catalog", "movie")
+    stream_dir = os.path.join(OUTPUT_DIR, "stream", "movie")
+    os.makedirs(catalog_dir, exist_ok=True)
+    os.makedirs(stream_dir, exist_ok=True)
 
     posts = get_all_posts()
     print(f"Entradas obtenidas del feed: {len(posts)}")
@@ -213,6 +256,7 @@ def main():
 
     with open("manifest.json", "r", encoding="utf-8") as f:
         manifest_data = json.load(f)
+    manifest_data = sanitize_manifest(manifest_data)
     with open(os.path.join(OUTPUT_DIR, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest_data, f, ensure_ascii=False, indent=2)
 
@@ -221,12 +265,18 @@ def main():
             with open(logo_name, "rb") as src_img, open(os.path.join(OUTPUT_DIR, logo_name), "wb") as dst_img:
                 dst_img.write(src_img.read())
 
-    catalog_path = os.path.join(OUTPUT_DIR, "catalog", "movie", "classicofilm-mp4.json")
+    catalog_path = os.path.join(catalog_dir, "classicofilm-mp4.json")
     with open(catalog_path, "w", encoding="utf-8") as f:
         json.dump({"metas": metas}, f, ensure_ascii=False, indent=2)
 
+    for start in range(0, len(metas), PAGE_SIZE):
+        chunk = metas[start:start + PAGE_SIZE]
+        page_path = os.path.join(catalog_dir, f"classicofilm-mp4-skip={start}.json")
+        with open(page_path, "w", encoding="utf-8") as f:
+            json.dump({"metas": chunk}, f, ensure_ascii=False, indent=2)
+
     for imdb_id, stream_list in streams_by_imdb.items():
-        stream_path = os.path.join(OUTPUT_DIR, "stream", "movie", f"{imdb_id}.json")
+        stream_path = os.path.join(stream_dir, f"{imdb_id}.json")
         with open(stream_path, "w", encoding="utf-8") as f:
             json.dump({"streams": stream_list}, f, ensure_ascii=False, indent=2)
 
