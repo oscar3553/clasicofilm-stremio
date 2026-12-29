@@ -8,13 +8,13 @@ from bs4 import BeautifulSoup
 
 BLOG_FEED_URL = "https://www.classicofilm.com/feeds/posts/default"
 OUTPUT_DIR = "addon"
-PAGE_SIZE = 50  # Cambia a 100 si prefieres lotes de 100 películas
+PAGE_SIZE = 200
 
 
 def fetch_json(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.5)"}
+        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.6)"}
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -127,7 +127,7 @@ def extract_year(title_text, body_text):
 
 def clean_movie_title(title_text):
     t = re.sub(
-        r"\b(UHD-?\s*2160p|UHD-?\s*1080p|4K|FHD|HD-?\s*1080p|HD-?\s*720p|1080p|720p|2160p)\b",
+        r"\b(UHD-?\s*2160p|UHD-?\s*1080p|UHD|4K|FHD|HD-?\s*1080p|HD-?\s*720p|1080p|720p|2160p)\b",
         "",
         title_text,
         flags=re.IGNORECASE
