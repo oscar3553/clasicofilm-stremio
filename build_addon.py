@@ -4,6 +4,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
+from bs4 import BeautifulSoup
 
 BLOG_FEED_URL = "https://www.classicofilm.com/feeds/posts/default"
 OUTPUT_DIR = "addon"
@@ -13,7 +14,7 @@ PAGE_SIZE = 50  # Cambia a 100 si prefieres lotes de 100 películas
 def fetch_json(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.4)"}
+        headers={"User-Agent": "Mozilla/5.0 (ClasicoFilm-Stremio-Builder/1.5)"}
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -62,19 +63,45 @@ def clean_synopsis_text(synopsis):
     return synopsis
 
 
-def extract_hf_mp4_urls(raw_html):
-    text = raw_html.replace("\\/", "/")
-    text = strip_styles_and_scripts(text)
-    text = urllib.parse.unquote(text)
+def normalize_hf_url(url):
+    url = html.unescape(urllib.parse.unquote(url)).strip().strip("'\"<>")
+    url = re.sub(r"^https?://(?:www\.)?hf\.co/", "https://huggingface.co/", url, flags=re.IGNORECASE)
+    url = url.replace("/blob/", "/resolve/")
+    return url
 
-    pattern = r"https?://(?:www\.)?(?:huggingface\.co|hf\.co)/[^\s'\"<>\\]+\.mp4(?:\?[^\s'\"<>\\]*)?"
-    matches = re.findall(pattern, text, flags=re.IGNORECASE)
+
+def is_hf_mp4(url):
+    low = url.lower()
+    return ("huggingface.co/" in low) and (".mp4" in low)
+
+
+def extract_hf_mp4_urls(raw_html):
+    normalized_html = html.unescape(raw_html.replace("\\/", "/"))
+    soup = BeautifulSoup(normalized_html, "html.parser")
+
+    candidates = []
+
+    for tag in soup.find_all(["source", "video"]):
+        src = tag.get("src")
+        if src:
+            candidates.append(normalize_hf_url(src))
+
+    for tag in soup.find_all("a"):
+        href = tag.get("href")
+        if href:
+            candidates.append(normalize_hf_url(href))
+
+    regex_matches = re.findall(
+        r"https?://(?:www\.)?(?:huggingface\.co|hf\.co)/[^\s'\"<>\\]+\.mp4(?:\?[^\s'\"<>\\]*)?",
+        urllib.parse.unquote(normalized_html),
+        flags=re.IGNORECASE,
+    )
+    for m in regex_matches:
+        candidates.append(normalize_hf_url(m))
 
     cleaned = []
-    for u in matches:
-        u = re.sub(r"^https?://(?:www\.)?hf\.co/", "https://huggingface.co/", u, flags=re.IGNORECASE)
-        u = u.replace("/blob/", "/resolve/")
-        if u not in cleaned:
+    for u in candidates:
+        if is_hf_mp4(u) and u not in cleaned:
             cleaned.append(u)
     return cleaned
 
@@ -208,7 +235,6 @@ def main():
 
     metas = []
     streams_by_imdb = {}
-    sample_logged = 0
 
     for entry in posts:
         raw_title = html.unescape(entry.get("title", {}).get("$t", "")).strip()
@@ -221,11 +247,6 @@ def main():
 
         hf_urls = extract_hf_mp4_urls(raw_content)
         if not hf_urls:
-            if sample_logged < 3 and (".mp4" in raw_content.lower() or "huggingface" in raw_content.lower()):
-                found = re.findall(r".{0,40}(?:huggingface|hf\.co|\.mp4).{0,60}", raw_content, flags=re.IGNORECASE)
-                if found:
-                    print(f"[MUESTRA] '{raw_title}' -> {found[0]}")
-                    sample_logged += 1
             continue
 
         resolution = extract_resolution(raw_title)
