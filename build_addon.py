@@ -307,13 +307,13 @@ def main():
             with open(logo_name, "rb") as src_img, open(os.path.join(OUTPUT_DIR, logo_name), "wb") as dst_img:
                 dst_img.write(src_img.read())
 
-    catalog_path = os.path.join(catalog_dir, "classicofilm-mp4.json")
+    catalog_path = os.path.join(catalog_dir, "clasicofilm-mp4.json")
     with open(catalog_path, "w", encoding="utf-8") as f:
         json.dump({"metas": metas}, f, ensure_ascii=False, indent=2)
 
     for start in range(0, len(metas), PAGE_SIZE):
         chunk = metas[start:start + PAGE_SIZE]
-        page_path = os.path.join(catalog_dir, f"classicofilm-mp4-skip={start}.json")
+        page_path = os.path.join(catalog_dir, f"clasicofilm-mp4-skip={start}.json")
         with open(page_path, "w", encoding="utf-8") as f:
             json.dump({"metas": chunk}, f, ensure_ascii=False, indent=2)
 
