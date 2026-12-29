@@ -196,6 +196,13 @@ def main():
 
     posts = get_all_posts()
     print(f"Entradas obtenidas del feed: {len(posts)}")
+    hf_hits = sum(
+        1 for e in posts
+        if "huggingface" in json.dumps(e, ensure_ascii=False).lower()
+        or "hf.co" in json.dumps(e, ensure_ascii=False).lower()
+    )
+    mp4_hits = sum(1 for e in posts if ".mp4" in json.dumps(e, ensure_ascii=False).lower())
+    print(f"[DIAG] Entradas con huggingface/hf.co: {hf_hits} | con .mp4: {mp4_hits}")
 
     metas = []
     streams_by_imdb = {}
