@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt0034578",
+      "type": "movie",
+      "name": "Capitanes de las nubes",
+      "year": 1942,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinFA-DMLJyRHWmLIbAyUVI_wDPJw3t90T1D-bt6Vl8RDhAiDYY6zMTm1r_BuHeRMVDXJeRuvKK5KTLNp6MawDZHCz2RpWVrnp9dF7QM65ZOi2NGCQLYGkQLPcrUt9HAG5wYKnME4EmFdX47eYVoMsbKLAh-HLlpJKWKO1DmhewjK388TVbe8o24RkEjLsJ/s320/OIP.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinFA-DMLJyRHWmLIbAyUVI_wDPJw3t90T1D-bt6Vl8RDhAiDYY6zMTm1r_BuHeRMVDXJeRuvKK5KTLNp6MawDZHCz2RpWVrnp9dF7QM65ZOi2NGCQLYGkQLPcrUt9HAG5wYKnME4EmFdX47eYVoMsbKLAh-HLlpJKWKO1DmhewjK388TVbe8o24RkEjLsJ/s320/OIP.jpg"
+    },
+    {
       "id": "tt0043379",
       "type": "movie",
       "name": "El hidalgo de los mares",
